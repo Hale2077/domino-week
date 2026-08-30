@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.hale2077.twa",
+        "sha256_cert_fingerprints": ["D1:2A:49:73:E0:04:F2:E1:34:3A:D9:A3:66:82:16:C7:28:20:FF:B4:80:81:27:8B:34:74:A2:E0:1A:60:37:EB"]
+      }
+    }]
